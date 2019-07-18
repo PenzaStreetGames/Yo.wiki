@@ -2,7 +2,7 @@
 Ё - язык программирования, имеющий минимальную реализацию и большие амбиции. Для полноценного развития нужна полная открытость и прозрачность. Для этих целей был создан этот справочник.
 ### Разделы
 * [Руководство пользователя](https://github.com/PenzaStreetGames/Yo/wiki/Руководство-пользователя)
-* [Среда разработки](https://github.com/PenzaStreetGames/Yo/wiki/yocode)
-* [История версий](https://github.com/PenzaStreetGames/Yo/wiki/history)
-* [Транслятор](https://github.com/PenzaStreetGames/Yo/wiki/yotranslator)
-* [Виртуальная машина](https://github.com/PenzaStreetGames/Yo/wiki/yovirmac)
+* [Среда разработки](https://github.com/PenzaStreetGames/Yo/wiki/Среда-разработки)
+* [История версий](https://github.com/PenzaStreetGames/Yo/wiki/История-версий)
+* [Транслятор](https://github.com/PenzaStreetGames/Yo/wiki/Транслятор)
+* [Виртуальная машина](https://github.com/PenzaStreetGames/Yo/wiki/Виртуальная-машина)
