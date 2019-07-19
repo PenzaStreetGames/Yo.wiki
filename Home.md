@@ -3,6 +3,5 @@
 ### Разделы
 * [Руководство пользователя](https://github.com/PenzaStreetGames/Yo/wiki/Руководство-пользователя)
 * [Среда разработки](https://github.com/PenzaStreetGames/Yo/wiki/Среда-разработки)
-* [История версий](https://github.com/PenzaStreetGames/Yo/wiki/История-версий)
 * [Транслятор](https://github.com/PenzaStreetGames/Yo/wiki/Транслятор)
 * [Виртуальная машина](https://github.com/PenzaStreetGames/Yo/wiki/Виртуальная-машина)
