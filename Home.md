@@ -5,3 +5,5 @@
 * [Среда разработки](https://github.com/PenzaStreetGames/Yo/wiki/Среда-разработки)
 * [Транслятор](https://github.com/PenzaStreetGames/Yo/wiki/Транслятор)
 * [Виртуальная машина](https://github.com/PenzaStreetGames/Yo/wiki/Виртуальная-машина)
+### Yo Struct
+* [Руководство пользователя](https://github.com/PenzaStreetGames/Yo/wiki/Yo-Struct-Руководство-пользователя)
